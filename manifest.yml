@@ -1,0 +1,19 @@
+---
+applications:
+  - name: 4dbboot
+    path: target/4dbboot-0.0.1-SNAPSHOT.war
+    random-route: true
+    memory: 1024M
+    buildpacks:
+    - java_buildpack
+    services:
+    - hana_container
+    env:
+     JBP_CONFIG_OPEN_JDK_JRE: '{ jre: { version: 17.+ } }'
+#    env:
+#    JBP_CONFIG_OPEN_JDK_JRE: '{ jre: { version: 17.+ } }'
+#      SPRING_DATASOURCE_DRIVERCLASSNAME: com.sap.db.jdbc.Driver
+#      SPRING_DATASOURCE_PASSWORD: Bp7wXF5GMCeWZkaqYBMVvtts6AVSCyFiF2CABXfuUBf12uVCeEKNGTBZ0LVhGidCZg2ppKPcvbet_r4KpAvbYScC5SQMewy3O8e-LP5rytNHPBNAjO8iqfeYvO999-nP
+#      SPRING_DATASOURCE_URL: jdbc:sap://0ecfa16b-ff6d-4d75-bd79-0609df1bea56.hana.trial-us10.hanacloud.ondemand.com:443/?databaseName=YOUR_DATABASE_NAME
+#      SPRING_DATASOURCE_USERNAME: USR_41DKXUICOM96UWMLPUVF61B5D
+#      SPRING_JPA_DATABASE_PLATFORM: org.hibernate.dialect.HANAColumnStoreDialect
